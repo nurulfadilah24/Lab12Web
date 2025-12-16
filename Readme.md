@@ -1,7 +1,7 @@
 # Praktikum 12: Autentikasi dan Session  
 # Mata Kuliah: Pemrograman Web 1   
-# Nama: She She Metahanover
-# NIM: 312410432
+# Nama: Nurul fadilah
+# NIM: 312410689
 
 ---
 
@@ -36,7 +36,7 @@ Tools: VSCode, Git
 ## Screenshot Preview:
 
 # Halaman Login
-<img src="login.png" width="450">
+<img src="<img width="424" height="588" alt="login" src="https://github.com/user-attachments/assets/4f18f332-e92a-4beb-81c9-b4c47f44f4a2" />
 
 
 
@@ -51,7 +51,8 @@ Fungsi:
 Tujuan: Menjamin bahwa hanya pengguna yang terdaftar yang dapat mengakses fitur aplikasi, meningkatkan keamanan sistem.
 
 # Halaman Data Artikel 
-<img src="daftar_user.png" width="450">
+<img src="<img width="627" height="583" alt="halaman_home" src="https://github.com/user-attachments/assets/85d8dc28-d5c4-4886-b373-1daf2cb623b3" />
+" width="450">
 >
 
 Fungsi:
@@ -64,7 +65,8 @@ Fungsi:
 Tujuan: Memberikan kontrol penuh terhadap konten, sehingga admin dapat mengelola artikel dengan mudah.
 
 # Halaman Tambah Artikel 
-<img src="form_tambah_user.png" width="450">
+<img src="<img width="661" height="574" alt="form_tambah_user" src="https://github.com/user-attachments/assets/f10ef72a-14aa-4823-906e-cf5fc15f65c5" />
+" width="450">
 
 
 
@@ -78,7 +80,8 @@ Fungsi:
 Tujuan: Memudahkan admin/user untuk memasukkan konten baru secara cepat dan terstruktur.
 
 ## Halaman Profil 
-<img src="halaman_profile.png" width="450">
+<img src="<img width="664" height="600" alt="halaman_profile" src="https://github.com/user-attachments/assets/36e2a40b-5c07-432e-855e-7392acccab3f" />
+" width="450">
 
 
 
